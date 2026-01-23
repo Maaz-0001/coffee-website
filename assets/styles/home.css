@@ -199,10 +199,12 @@ a{
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  padding: 40px 50px 180px 50px;
+  padding: 120px 50px 180px 50px;
+}
+.table-container-div{
 }
 table{
-  width: 1300px;
+  width: 100%;
   margin-top: 40px;
 }
 th, td {
